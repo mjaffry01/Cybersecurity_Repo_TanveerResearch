@@ -1,0 +1,104 @@
+[
+  {
+    "routine": "GenerateExcludeList / isExcludedSheet",
+    "feature": "Configuration: Include in reports",
+    "status": "Translated",
+    "detail": "Only included, non-archived assessment units feed dashboards, summaries, charts and the matrix."
+  },
+  {
+    "routine": "GetSheetData_v4",
+    "feature": "Shared collection and report service",
+    "status": "Translated",
+    "detail": "Collects typed records using AllValues, NotInPlace and InPlace filters. Field names replace fragile array indexes."
+  },
+  {
+    "routine": "Dashboard_v4",
+    "feature": "Dashboard",
+    "status": "Translated",
+    "detail": "Per-unit totals, completion, validated, open, due-date buckets, update-age buckets and weekly/monthly activity."
+  },
+  {
+    "routine": "DrawCharts_v4",
+    "feature": "Charts",
+    "status": "Translated with correction",
+    "detail": "Preserves status and overdue categories; fixes the source bug that also counted on-track items as overdue. Uses readable bar charts instead of Excel bar-of-pie objects."
+  },
+  {
+    "routine": "CreateMatrix_v4",
+    "feature": "Requirement matrix",
+    "status": "Translated",
+    "detail": "One master requirement per row, one included unit per column. Preserves No/Pending/Yes/N/A/absent precedence."
+  },
+  {
+    "routine": "GenerateSummaries_v4",
+    "feature": "Generate reports",
+    "status": "Translated",
+    "detail": "Creates both action-item and in-place summaries from current database records."
+  },
+  {
+    "routine": "Action_Items_Summary_v4",
+    "feature": "Action items + CSV",
+    "status": "Translated with correction",
+    "detail": "Preserves all 12 columns and now fills tracking/start dates. Updated and risk use their actual fields, fixing stale source indexes."
+  },
+  {
+    "routine": "In_Place_Summary_v4",
+    "feature": "In-place summary + CSV",
+    "status": "Translated with correction",
+    "detail": "Includes actions completed, documentation, sample, comments and assignment. The source Date Closed column is empty and is shown/exported as unavailable rather than invented."
+  },
+  {
+    "routine": "PopulateTemplate_v4",
+    "feature": "Template: Populate from library",
+    "status": "Translated",
+    "detail": "Builds all 93 requirement blocks from the master definitions, copying editable defaults from the first block."
+  },
+  {
+    "routine": "CreateAssetSheets_v4",
+    "feature": "Configuration: Create units",
+    "status": "Translated",
+    "detail": "Copies the current template once per requested name. Existing names are skipped case-insensitively."
+  },
+  {
+    "routine": "CreateControlPanel",
+    "feature": "Control panel",
+    "status": "Translated",
+    "detail": "The seven main VBA buttons are represented as application actions."
+  },
+  {
+    "routine": "CleanTemplate",
+    "feature": "Template: Keep first block",
+    "status": "Translated",
+    "detail": "Reduces only the template to its first block without changing existing assessment units."
+  },
+  {
+    "routine": "RemoveAssetSheets",
+    "feature": "Configuration: Archive / restore",
+    "status": "Adapted",
+    "detail": "Archives selected assessment units instead of irreversible sheet deletion. Archived units are omitted from reports and remain restorable."
+  },
+  {
+    "routine": "ApplyRiskFormattingToAll / ApplyRiskBlockFormatting",
+    "feature": "Calculated score badges and forms",
+    "status": "Translated",
+    "detail": "Uses source thresholds ≤6, 7–15 and >15. Zero-effectiveness and N/A calculations additionally require review."
+  },
+  {
+    "routine": "FixRiskRounding / SwitchToControlEffectiveness",
+    "feature": "Central scoring model",
+    "status": "Translated",
+    "detail": "Residual risk uses Excel integer rounding. Configuration supports current, legacy decimal and zero-effectiveness utility formulas."
+  },
+  {
+    "routine": "SheetExists / CurrentStatus",
+    "feature": "Uniqueness checks and operation feedback",
+    "status": "Translated",
+    "detail": "Server-side unique-name checks and visible success/error messages replace Excel lookup and status-bar operations."
+  },
+  {
+    "routine": "PopulateTemplateOldFormula_v4 / CreateControlPanel_old",
+    "feature": "Scoring profiles and control panel",
+    "status": "Translated",
+    "detail": "The legacy template rounds likelihood to one decimal. Both control-panel versions call the same seven workflows."
+  }
+]
